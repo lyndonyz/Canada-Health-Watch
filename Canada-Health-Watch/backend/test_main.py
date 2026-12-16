@@ -1,4 +1,5 @@
 import os
+
 os.environ.setdefault("DATABASE_URL", "postgresql://unused")
 
 from fastapi.testclient import TestClient
